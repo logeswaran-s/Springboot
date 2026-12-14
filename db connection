@@ -1,0 +1,24 @@
+package loges;
+import java.sql.*;
+public class Task1 {
+
+	public static void main(String[] args) {
+		
+		try {
+			Connection con=DriverManager.getConnection(
+					"jdbc:oracle:thin:@localhost:1521:xe",
+					"loges","123456"
+				);
+			
+			PreparedStatement ps=con.prepareStatement("insert into loges values(?,?)");
+			ps.setInt(1,45);
+			ps.setString(2,"Logeswran");
+			ps.executeQuery();
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+
+	}
+
+}
