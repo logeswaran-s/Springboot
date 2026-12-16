@@ -1,0 +1,132 @@
+package loges;
+
+import jakarta.servlet.ServletException;
+import jakarta.servlet.annotation.WebServlet;
+import jakarta.servlet.http.HttpServlet;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpServletResponse;
+import java.io.IOException;
+import java.io.PrintWriter;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
+
+/**
+ * Servlet implementation class logeswaran
+ */
+@WebServlet("/logeswaran")
+public class logeswaran extends HttpServlet {
+	private static final long serialVersionUID = 1L;
+       
+    /**
+     * @see HttpServlet#HttpServlet()
+     */
+    public logeswaran() {
+        super();
+        // TODO Auto-generated constructor stub
+    }
+
+	/**
+	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse response)
+	 */
+	protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+//		response.setContentType("text/html");
+//		PrintWriter out=response.getWriter();
+//		String s=request.getParameter("name");
+//		out.print("Hello World");
+		
+//		response.setContentType("text/html");
+//		PrintWriter out=response.getWriter();
+//		String s=request.getParameter("name");
+//		out.print("Student Name :"+s+"<br><br>");
+//		String q=request.getParameter("Id");
+//		out.print("Student Id :"+q+"<br><br>");
+//		String w=request.getParameter("Dept");
+//		out.print("Student Dept :"+w+"<br><br>");
+		
+//		response.setContentType("text/html");
+//		PrintWriter out=response.getWriter();
+//		String u=request.getParameter("U_name");
+//		String p=request.getParameter("pas");
+//		if(u.equals("Logeswaran") && p.equals("loges"))
+//		{
+//			out.print("Login sucessfull....");
+//		}
+//		else 
+//		{
+//			out.print("Invaild usernmae or password");
+//		}
+		
+//		response.setContentType("text/html");
+//		PrintWriter out=response.getWriter();
+//		String a1=request.getParameter("a");
+//		String b1=request.getParameter("b");
+//		int n1=Integer.parseInt(a1);
+//		int n2=Integer.parseInt(b1);
+//		out.print(+n1+n2+"<br>");
+//		out.print(n1-n2+"<br>");
+//		out.print(n1*n2+"<br>");
+//		out.print(n1/n2+"<br>");
+		
+//		try {
+//			Class.forName("oracle.jdbc.driver.OracleDriver");
+//			response.setContentType("text/html");
+//			PrintWriter out=response.getWriter();
+//			Connection con=DriverManager.getConnection("jdbc:oracle:thin:@localhost:1521:xe","Loges","123456");
+//			PreparedStatement ps=con.prepareStatement("insert into emp1 values(?,?,?,?)");
+//			ps.setString(1,"Logeswaran");
+//			ps.setInt(2,45);
+//			ps.setInt(3,15000);
+//			ps.setString(4,"Web developer");
+//			ps.executeUpdate();
+//			out.print("sucess");
+//			
+//			
+//		} catch (SQLException e) {
+//			
+//			e.printStackTrace();
+//		} catch (ClassNotFoundException e) {
+//			// TODO Auto-generated catch block
+//			e.printStackTrace();
+//		}
+		
+//		response.setContentType("text/html");
+//		PrintWriter out=response.getWriter();
+//		String s=request.getParameter("a");
+//		String s1=request.getParameter("b");
+//		String s2=request.getParameter("c");
+//		String s3=request.getParameter("d");
+//		out.print("E_name :"+s+"<br>");
+//		out.print("E_Id :"+s1+"<br>");
+//		out.print("E_Salary :"+s2+"<br>");
+//		out.print("E_Dept :"+s3);
+		
+		response.setContentType("text/html");
+		PrintWriter out=response.getWriter();
+		String a1=request.getParameter("a");
+		int n1=Integer.parseInt(a1);
+		int t=n1%2;
+		
+		if(t==0)
+		{
+			out.print("Even number");
+		}
+		else
+		{
+			out.print("add number");
+		}
+												   
+		
+		
+	}
+
+	/**
+	 * @see HttpServlet#doPost(HttpServletRequest request, HttpServletResponse response)
+	 */
+	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		// TODO Auto-generated method stub
+		doGet(request, response);
+	}
+
+}
